@@ -12,8 +12,8 @@
 
 # Introduction
 
-## What is Terraform? 
+* What is Terraform? 
 
-### Why Teraform? 
+* Why Teraform? 
 
-#### What are the use cases? 
+* What are the use cases? 
