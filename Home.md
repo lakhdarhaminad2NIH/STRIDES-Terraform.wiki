@@ -1,16 +1,10 @@
 ***
 # STRIDES-Terraform wiki
-***
-
 ## Wiki on best-practices for Terraform 
-
 ***
+
 ##### Table of Contents  
-[Introduction](#intro)
-
-[Dependencies](#depend)
-
-[How to Set Up](#setup)
-
-[Issues Confronted](#issues)
-...snip...    
+1. [Introduction](#intro)
+2. [Dependencies](#depend)
+3. [How to Set Up](#setup)
+4. [Issues Confronted](#issues)
