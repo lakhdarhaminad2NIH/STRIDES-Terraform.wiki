@@ -1,5 +1,6 @@
 ***
 # STRIDES-Terraform wiki
+***
 ## Wiki on best-practices for Terraform 
 ***
 
