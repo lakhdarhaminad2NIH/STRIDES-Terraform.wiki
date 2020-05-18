@@ -6,16 +6,8 @@
 
 ***
 ##### Table of Contents  
-[Introduction](#headers)
-[Dependencies](#headers)
-[How to Set Up](#emphasis)
-[Issues Confronted](#emphasis)
+[Introduction](#intro)
+[Dependencies](#depend)
+[How to Set Up](#setup)
+[Issues Confronted](#issues)
 ...snip...    
-<a name="headers"/>
-## Introduction
-
-## Dependencies
-
-## How to Set Up
-
-## Issues Confronted
