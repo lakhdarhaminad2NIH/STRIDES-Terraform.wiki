@@ -11,3 +11,9 @@
 4. [Issues Confronted](#issues)
 
 # Introduction
+
+## What is Terraform? 
+
+### Why Teraform? 
+
+#### What are the use cases? 
