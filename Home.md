@@ -1,4 +1,5 @@
-# Welcome to the STRIDES-Terraform wiki!
+# STRIDES-Terraform wiki
+***
 
 ##### Table of Contents  
 [Headers](#headers)  
