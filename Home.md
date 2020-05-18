@@ -6,9 +6,8 @@
 
 ##### Table of Contents  
 1. [Introduction](#Introduction)
-2. [Dependencies](#depend)
-3. [How to Set Up](#setup)
-4. [Issues Confronted](#issues)
+2. [How to Set Up](#setup)
+3. [Issues Confronted](#issues)
 
 # Introduction
 
